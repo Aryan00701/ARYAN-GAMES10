@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nebula Games | Contact</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="logo">
+      <span class="logo-mark">NG</span>
+      <span class="logo-text">Nebula <span>Games</span></span>
+    </div>
+    <nav class="main-nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="games.html" class="nav-link">Games</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="contact.html" class="nav-link btn-primary active">Contact</a>
+    </nav>
+  </header>
+
+  <section class="section">
+    <div class="section-header">
+      <h2>Contact & Support</h2>
+      <p class="section-subtitle">
+        Reach out for player support, partnership inquiries or press requests.
+      </p>
+    </div>
+
+    <div class="contact-layout">
+      <form class="contact-form">
+        <div class="field-row">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input type="text" id="name" placeholder="Enter your full name">
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input type="email" id="email" placeholder="you@example.com">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="type">I am contacting as</label>
+          <select id="type">
+            <option>Player</option>
+            <option>Game studio</option>
+            <option>Content creator</option>
+            <option>Press / media</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="Tell us how we can help..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary wide">Send message</button>
+        <p class="micro-copy">
+          By submitting, you agree that we may contact you regarding your request.
+        </p>
+      </form>
+
+      <aside class="contact-sidebar">
+        <div class="contact-card">
+          <h3>Support</h3>
+          <p>Email: support@nebulagames.com</p>
+          <p>Response time: within 24 hours.</p>
+        </div>
+        <div class="contact-card">
+          <h3>Studios & Partnerships</h3>
+          <p>studios@nebulagames.com</p>
+          <p>We help you launch, promote and grow your games.</p>
+        </div>
+        <div class="contact-card">
+          <h3>Press</h3>
+          <p>press@nebulagames.com</p>
+          <p>Request review keys, assets and interview slots.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <footer class="main-footer">
+    <div class="footer-left">
+      <span class="logo-mark small">NG</span>
+      <span class="footer-text">We’re here to help, 7 days a week.</span>
+    </div>
+    <div class="footer-right">
+      <a href="index.html">Back to home</a>
+      <a href="games.html">View games</a>
+    </div>
+  </footer>
+  <script>
+  window.addEventListener("load", function () {
+    document.body.classList.add("loaded");
+  });
+</script>
+</body>
+</html>

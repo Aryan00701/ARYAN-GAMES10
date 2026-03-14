@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nebula Games | Store</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="logo">
+      <span class="logo-mark">NG</span>
+      <span class="logo-text">Nebula <span>Games</span></span>
+    </div>
+    <nav class="main-nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="games.html" class="nav-link active">Games</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="contact.html" class="nav-link btn-primary">Contact</a>
+    </nav>
+  </header>
+
+  <section class="section">
+    <div class="section-header">
+      <h2>Game Store</h2>
+      <p class="section-subtitle">
+        Filter by genre, popularity or price and instantly add to your library.
+      </p>
+    </div>
+
+    <!-- Fake filter bar (UI only) -->
+    <div class="filter-bar">
+      <div class="filter-group">
+        <label>Genre</label>
+        <select>
+          <option>All</option>
+          <option>Action</option>
+          <option>Adventure</option>
+          <option>RPG</option>
+          <option>Indie</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label>Sort by</label>
+        <select>
+          <option>Most popular</option>
+          <option>Top rated</option>
+          <option>Newest</option>
+          <option>Price: Low to High</option>
+          <option>Price: High to Low</option>
+        </select>
+      </div>
+      <div class="filter-group full">
+        <input type="text" placeholder="Search for a game, studio or tag...">
+      </div>
+    </div>
+
+    <!-- Games grid -->
+    <div class="game-grid store-grid">
+      <article class="game-card">
+        <div class="game-thumb thumb-1"></div>
+        <div class="game-info">
+          <h3>Starfall Odyssey</h3>
+          <p>Explore handcrafted star systems and lead your crew to glory.</p>
+          <div class="meta-row">
+            <span class="pill">RPG</span>
+            <span class="pill">Story-rich</span>
+          </div>
+          <div class="price-row">
+            <span class="price">₹2,499</span>
+            <button class="btn-mini">Add to cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="game-card">
+        <div class="game-thumb thumb-2"></div>
+        <div class="game-info">
+          <h3>Neon Arena: Zero</h3>
+          <p>Competitive shooter with weekly events and ranked ladders.</p>
+          <div class="meta-row">
+            <span class="pill">Shooter</span>
+            <span class="pill">Online</span>
+          </div>
+          <div class="price-row">
+            <span class="price">Free-to-play</span>
+            <button class="btn-mini">Add to library</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="game-card">
+        <div class="game-thumb thumb-3"></div>
+        <div class="game-info">
+          <h3>Echoes of Ember</h3>
+          <p>A cinematic adventure with environmental puzzles and secrets.</p>
+          <div class="meta-row">
+            <span class="pill">Adventure</span>
+            <span class="pill">Puzzle</span>
+          </div>
+          <div class="price-row">
+            <span class="price">₹999</span>
+            <button class="btn-mini">Add to cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="game-card">
+        <div class="game-thumb thumb-4"></div>
+        <div class="game-info">
+          <h3>Skyline Drifters</h3>
+          <p>Arcade racer with stylized tracks above a neon metropolis.</p>
+          <div class="meta-row">
+            <span class="pill">Racing</span>
+            <span class="pill">Multiplayer</span>
+          </div>
+          <div class="price-row">
+            <span class="price">₹1,499</span>
+            <button class="btn-mini">Add to cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="game-card">
+        <div class="game-thumb thumb-5"></div>
+        <div class="game-info">
+          <h3>Forgotten Circuit</h3>
+          <p>Retro-inspired platformer set inside a glitching mainframe.</p>
+          <div class="meta-row">
+            <span class="pill">Indie</span>
+            <span class="pill">Platformer</span>
+          </div>
+          <div class="price-row">
+            <span class="price">₹599</span>
+            <button class="btn-mini">Add to cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="game-card">
+        <div class="game-thumb thumb-6"></div>
+        <div class="game-info">
+          <h3>Solar Tactics</h3>
+          <p>Turn-based strategy on dynamically shifting solar maps.</p>
+          <div class="meta-row">
+            <span class="pill">Strategy</span>
+            <span class="pill">Tactics</span>
+          </div>
+          <div class="price-row">
+            <span class="price">₹1,199</span>
+            <button class="btn-mini">Add to cart</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <footer class="main-footer">
+    <div class="footer-left">
+      <span class="logo-mark small">NG</span>
+      <span class="footer-text">Need help? Visit our support center.</span>
+    </div>
+    <div class="footer-right">
+      <a href="contact.html">Contact</a>
+      <a href="#">Refund policy</a>
+    </div>
+  </footer>
+<script>
+  window.addEventListener("load", function () {
+    document.body.classList.add("loaded");
+  });
+</script>
+</body>
+</html>
